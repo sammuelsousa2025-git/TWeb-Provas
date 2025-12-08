@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project.css">
+    <title>Coffe shop</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <span>Coffe Shop</span>
+            <div class="header-right">
+                <button class="location">
+                    <img src="./imagens/icone/location.svg" alt="Localização">
+                    <p>Cedro, CE</p>
+                </button>
+                <button class="cart">
+                    <img src="./imagens/icone/cart.svg" alt="Carrinho">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1>Encontre o café perfeito para qualquer hora do dia</h1>
+                <p> Com o Coffe shop você tem acesso aos mais variados tipos de café do mercado.</p>
+                <div class="serviços">
+                    <ul>
+                        <li>Compra simples e segura</li>
+                        <li>entrega rápida e rastreada</li>
+                        <li>Embalagem mantém o café intacto</li>
+                        <li>Ocafé chega fresquinho até você</li>
+                    </ul>
+                </div>
+                <div class="botoescompra">
+                    <div class="comprar"><button>comprar</button>
+                    </div>
+                    <div class="botaoexplorar">
+                        <button>Explorar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="imagens/cafe.png" alt="Copo de Café">
+            </div>
+        </div>
+
+    </section>
+    <section id="menu">
+        <div class="titulomenu">
+            <h2>Nossos Cafés</h2>
+        </div>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Expresso.png" alt="xícara de café ">
+            <strong>Expresso tradicional</strong>
+            <p>O tradicional café preto feito com água  quente e grãos moídos</p>
+            <div class="preco">R$9,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Café com Leite.png" alt="xícara de café com Leite">
+            <strong>café com Leite</strong>
+            <p>Meio a meio de expresso tradicional e leite vaporizado</p>
+            <div class="preco">R$10,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Mochaccino.png" alt="xícara de cafe">
+            <strong>Mochaccino</strong>
+            <p>Café expresso com calda de chocolate,pouco leite e espuma</p>
+            <div class="preco">R$11,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Árabe.png" alt="xícara de café">
+            <strong>Árabe</strong>
+            <p>Bebida preparada com grãos de<br>café Árabe e especiarías </p>
+            <div class="preco">R$13,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Americano.png" alt="">
+            <strong>Expresso Americano</strong>
+            <p>Expresso diluído,menos intenso <br>que o tradicional</p>
+            <div class="preco">R$9,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Latte.png" alt="xícara de café">
+            <strong>Latte</strong>
+            <p>Una dose de café expresso com o <br>dobro de leite e espuma cremosa</p>
+            <div class="preco">R$10,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Chocolate Quente.png" alt="xícara de café">
+            <strong>Chocolate quente</strong>
+            <p>bebida feita com chocolate <br>dissolvido no leite quente e Café</p>
+            <div class="preco">R$13,90
+            </div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Irlandês.png" alt="xícara de café">
+            <strong>Irlandês</strong>
+            <p>Bebida a base de café,uísque <br>Irlandês,açúcar e chantilly</p>
+            <div class="preco">R$14,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Expresso Cremoso.png" alt="xícara de café">
+            <strong>Expresso Cremoso</strong>
+            <p>afé expresso tradicional com <br>espuma cremosa</p>
+            <div class="preco">R$9,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Capuccino.png" alt="">
+            <strong>Capuccino</strong>
+            <p>Bebida com canela feitas em doses <br>iguais de café,leite e espuma</p>
+            <div class="preco">R$10,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Cubano.png" alt="">
+            <strong>Cubano</strong>
+            <p>Drink gelado de café expresso <br>com rum,creme de leite e hortelã</p>
+            <div class="preco">R$13,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Café Gelado.png" alt="">
+            <strong>Expresso Gelado</strong>
+            <p>bebida preparada com Café <br>expresso e cubos de gelo</p>
+            <div class="preco">R$9,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Macchiato.png" alt="xícara de café">
+            <strong>Macchiato</strong>
+            <p>Café expresso meisturado com um <br>pouco de leite quente e espuma</p>
+            <div class="preco">R$10,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+        <article class="cafe">
+            <img src="imagens/cafes/Type=Havaiano.png" alt="xícara de café">
+            <strong>Havaiano</strong>
+            <p>Bebida adocicada preparada com <br>café e leite de coco</p>
+            <div class="preco">R$13,90</div>
+            <div class="quantidade">
+                <button class="menos" onliclick="decreaseQuantity()">-</button>
+                <input type="text" class="quantity-display" value="1" readonly>
+                <button class="quantity-plus" onclick="increasequantity()">+</button>
+                <button>#</button>
+            </div>
+        </article>
+    </section>
+</body>
+
+</html>
